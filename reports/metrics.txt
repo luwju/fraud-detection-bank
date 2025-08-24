@@ -1,0 +1,19 @@
+=== AML Fraud Model Metrics ===
+Model: RandomForestClassifier
+ROC AUC: 0.6087
+Average Precision (PR AUC): 0.1233
+Tuned threshold (F2): 0.104272
+
+Confusion Matrix:
+[[39 53]
+ [ 1  7]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0     0.9750    0.4239    0.5909        92
+           1     0.1167    0.8750    0.2059         8
+
+    accuracy                         0.4600       100
+   macro avg     0.5458    0.6495    0.3984       100
+weighted avg     0.9063    0.4600    0.5601       100

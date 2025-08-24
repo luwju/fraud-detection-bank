@@ -1,0 +1,11 @@
+{
+  "model_path": "models\\aml_fraud_model_bundle.joblib",
+  "threshold": 0.10427191136207942,
+  "beta_used": 2.0,
+  "metrics_file": "reports\\metrics.txt",
+  "images": [
+    "reports/images/roc_curve.png",
+    "reports/images/precision_recall_curve.png",
+    "reports/images/confusion_matrix_tuned.png"
+  ]
+}
